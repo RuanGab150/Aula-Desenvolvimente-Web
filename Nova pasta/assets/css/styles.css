@@ -1,6 +1,8 @@
 :root{
     --text-gray: #9aa3bd;
     --bg-dark: #111;
+    --text-white: #fff;
+    --bg-button: #333;
 }
 
 
@@ -25,11 +27,26 @@
         display: flex;
         gap: 20px;
         align-items: center;
+        list-style: none;
 
         .item{
             .link{
                 color: var(--text-gray);
                 text-decoration: none;
+                transition: 0.3s;
+
+                &:hover,
+                &.active {
+                    color: var(--text-white);
+                }
+            }
+            .call-to-action{
+                background-color: var(--bg-button);
+                border: 1px solid var(--text-gray);
+                color: var(--text-white);
+                padding: 5px 10px;
+                border-radius: 20px;
+                font-size: 12px;
             }
         }
     }
