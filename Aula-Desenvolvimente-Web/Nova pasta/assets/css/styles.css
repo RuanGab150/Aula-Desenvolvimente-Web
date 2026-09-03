@@ -1,0 +1,137 @@
+:root{
+    --text-gray: #9aa3bd;
+    --bg-dark: #111;
+    --text-white: #fff;
+    --bg-button: #333;
+    --bg-hero: rgb(86, 28, 94);
+    --pink-primary: #d81ec9;
+    --pink-secondary: #e21a67;
+    --border-light: rgb(255, 255, 255, 0.3); 
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    block-size: border-box;
+    font-family: "Comic Neue", cursive;
+}
+
+.header-menu{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: var(--bg-dark);
+
+    .logo{
+        height: 60px;
+    }
+
+    .navigation{
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        list-style: none;
+
+        .item{
+            .link{
+                color: var(--text-gray);
+                text-decoration: none;
+                transition: 0.3s;
+
+                &:hover{
+                
+                    color: var(--text-white);
+                }
+            }
+            .call-to-action{
+                background-color: var(--bg-button);
+                border: 1px solid var(--text-gray);
+                color: var(--text-white);
+                padding: 5px 10px;
+                border-radius: 20px;
+                font-size: 12px;
+            }
+        }
+    }
+}
+
+.hero {
+    background-color: var(--bg-hero);
+    padding: 80px 0 15px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+    .title{
+        color: var(--text-white);
+
+        .highlight{
+            background-image: linear-gradient(to left, var(--pink-primary), var(--pink-secondary));
+            margin-bottom: 20px;
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+
+        }
+    }
+    .description{
+        color: var(--text-gray);
+        margin-bottom: 25px;
+    }
+
+    .search {
+        border-radius: 30px;
+        padding: 10px 15px;
+        background-color: var(--bg-button);
+        border: 1px solid var(--border-light);
+        color: var(--text-white);
+        outline: none;
+        max-width: 50%;
+        width: 100%;
+        transition: 0.2s;
+
+        &:hover{
+            border-color: var(--pink-primary);
+        }
+    }
+}
+
+.events {
+    padding: 30px 0;
+    background: var(--bg-hero);
+
+    .filter {
+        display: flex;
+        justify-content: center;
+
+        .filter-list {
+            display: flex;
+            list-style: none;
+            gap: 15px;
+
+            .item{
+                padding: 5px 10px;
+                border: 1px solid var(--border-light);
+                border-radius: 20px;
+                font-size: 11px;
+                color: var(--text-gray);
+                cursor: pointer;
+                transition: 0.3s;
+
+                &:active{
+                    background-color: var(--pink-secondary);
+                    border-color: var(--pink-secondary);
+                    color: var(--text-white);
+                }
+
+                &:hover{
+                    color: var(--text-white);
+                    border-color: var(--pink-secondary);
+                }
+            }
+        }
+    }
+}
+
+
